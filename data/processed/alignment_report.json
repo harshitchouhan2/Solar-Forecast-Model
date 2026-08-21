@@ -1,0 +1,15 @@
+{
+  "n_power_rows": 140256,
+  "n_wms_15min_blocks": 106118,
+  "n_matched_blocks": 65920,
+  "n_power_blocks_missing_wms": 74336,
+  "pct_power_blocks_missing_wms": 53.0002,
+  "power_time_range": [
+    "2022-08-01 00:00:00",
+    "2026-07-31 23:45:00"
+  ],
+  "wms_time_range": [
+    "2020-04-06 06:45:00",
+    "2026-08-19 18:15:00"
+  ]
+}

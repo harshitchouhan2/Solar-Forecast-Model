@@ -1,0 +1,241 @@
+{
+  "dataset": "WMS",
+  "n_rows_total": 1574382,
+  "n_unparsed_timestamps": 0,
+  "time_range": {
+    "start": "2020-04-06 06:45:00",
+    "end": "2026-08-19 18:29:00"
+  },
+  "missing_timestamps": {
+    "expected_timeline_points": 3350145,
+    "actual_unique_timestamps": 1574382,
+    "n_missing_timestamps": 1775763,
+    "pct_missing": 53.0056,
+    "n_gap_blocks": 2256,
+    "largest_gaps": [
+      {
+        "gap_start": "2026-05-21 18:30:00",
+        "gap_end": "2026-06-26 06:01:00",
+        "n_missing_blocks": 51092
+      },
+      {
+        "gap_start": "2021-04-30 18:30:00",
+        "gap_end": "2021-06-01 05:59:00",
+        "n_missing_blocks": 45330
+      },
+      {
+        "gap_start": "2022-06-04 18:30:00",
+        "gap_end": "2022-06-12 05:59:00",
+        "n_missing_blocks": 10770
+      },
+      {
+        "gap_start": "2023-12-23 17:37:00",
+        "gap_end": "2023-12-25 07:18:00",
+        "n_missing_blocks": 2262
+      },
+      {
+        "gap_start": "2024-12-31 17:53:00",
+        "gap_end": "2025-01-02 07:18:00",
+        "n_missing_blocks": 2246
+      },
+      {
+        "gap_start": "2024-02-25 18:21:00",
+        "gap_end": "2024-02-27 07:45:00",
+        "n_missing_blocks": 2245
+      },
+      {
+        "gap_start": "2023-11-04 17:41:00",
+        "gap_end": "2023-11-06 06:48:00",
+        "n_missing_blocks": 2228
+      },
+      {
+        "gap_start": "2020-10-30 17:43:00",
+        "gap_end": "2020-11-01 06:48:00",
+        "n_missing_blocks": 2226
+      },
+      {
+        "gap_start": "2024-08-10 17:35:00",
+        "gap_end": "2024-08-12 06:28:00",
+        "n_missing_blocks": 2214
+      },
+      {
+        "gap_start": "2026-01-19 18:11:00",
+        "gap_end": "2026-01-21 07:04:00",
+        "n_missing_blocks": 2214
+      },
+      {
+        "gap_start": "2020-12-23 18:30:00",
+        "gap_end": "2020-12-25 07:17:00",
+        "n_missing_blocks": 2208
+      },
+      {
+        "gap_start": "2024-05-20 17:26:00",
+        "gap_end": "2024-05-22 06:11:00",
+        "n_missing_blocks": 2206
+      },
+      {
+        "gap_start": "2025-02-14 18:11:00",
+        "gap_end": "2025-02-16 06:56:00",
+        "n_missing_blocks": 2206
+      },
+      {
+        "gap_start": "2025-02-05 18:22:00",
+        "gap_end": "2025-02-07 07:03:00",
+        "n_missing_blocks": 2202
+      },
+      {
+        "gap_start": "2022-03-15 18:30:00",
+        "gap_end": "2022-03-17 06:55:00",
+        "n_missing_blocks": 2186
+      },
+      {
+        "gap_start": "2024-08-30 18:18:00",
+        "gap_end": "2024-09-01 06:38:00",
+        "n_missing_blocks": 2181
+      },
+      {
+        "gap_start": "2022-09-06 18:26:00",
+        "gap_end": "2022-09-08 06:37:00",
+        "n_missing_blocks": 2172
+      },
+      {
+        "gap_start": "2024-08-20 18:30:00",
+        "gap_end": "2024-08-22 06:36:00",
+        "n_missing_blocks": 2167
+      },
+      {
+        "gap_start": "2020-06-10 18:30:00",
+        "gap_end": "2020-06-12 06:32:00",
+        "n_missing_blocks": 2163
+      },
+      {
+        "gap_start": "2022-08-26 18:30:00",
+        "gap_end": "2022-08-28 06:22:00",
+        "n_missing_blocks": 2153
+      }
+    ]
+  },
+  "missing_values": {
+    "ghi": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "poa": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "diffuse_radiation": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "ambient_temp_c": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "humidity_pct": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "wind_speed_ms": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "wind_direction_deg": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "rain_mm": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  },
+  "invalid_values": {
+    "ghi": {
+      "n_below_min": 0,
+      "n_above_max": 5,
+      "n_invalid_total": 5,
+      "pct_invalid": 0.0003,
+      "n_non_numeric_values": 97582,
+      "bounds_used": [
+        -5.0,
+        1500.0
+      ],
+      "actual_min": 0.0,
+      "actual_max": 2284.399
+    },
+    "poa": {
+      "n_below_min": 0,
+      "n_above_max": 0,
+      "n_invalid_total": 0,
+      "pct_invalid": 0.0,
+      "n_non_numeric_values": 37701,
+      "bounds_used": [
+        -5.0,
+        1600.0
+      ],
+      "actual_min": 0.0,
+      "actual_max": 1510.586
+    },
+    "ambient_temp_c": {
+      "n_below_min": 0,
+      "n_above_max": 0,
+      "n_invalid_total": 0,
+      "pct_invalid": 0.0,
+      "n_non_numeric_values": 2,
+      "bounds_used": [
+        -5.0,
+        55.0
+      ],
+      "actual_min": 0.0,
+      "actual_max": 44.27
+    },
+    "humidity_pct": {
+      "n_below_min": 0,
+      "n_above_max": 0,
+      "n_invalid_total": 0,
+      "pct_invalid": 0.0,
+      "n_non_numeric_values": 2,
+      "bounds_used": [
+        0.0,
+        100.0
+      ],
+      "actual_min": 0.0,
+      "actual_max": 98.0
+    },
+    "wind_speed_ms": {
+      "n_below_min": 0,
+      "n_above_max": 0,
+      "n_invalid_total": 0,
+      "pct_invalid": 0.0,
+      "n_non_numeric_values": 2,
+      "bounds_used": [
+        0.0,
+        40.0
+      ],
+      "actual_min": 0.0,
+      "actual_max": 16.41
+    }
+  },
+  "sampling_frequency": {
+    "expected_freq_minutes": 1,
+    "modal_observed_freq_minutes": 1.0,
+    "pct_matching_expected_freq": 99.8567,
+    "top_observed_intervals_minutes": {
+      "1.0": 1572125,
+      "691.0": 590,
+      "701.0": 30,
+      "722.0": 29,
+      "713.0": 24,
+      "710.0": 23,
+      "700.0": 23,
+      "718.0": 22,
+      "716.0": 22,
+      "707.0": 22
+    },
+    "n_intervals_checked": 1574381
+  },
+  "duplicate_timestamps": {
+    "n_duplicate_timestamp_rows": 0,
+    "n_unique_duplicated_timestamps": 0
+  }
+}

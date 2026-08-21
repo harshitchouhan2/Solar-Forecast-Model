@@ -1,0 +1,25 @@
+2026-08-21 08:00:31,060 | INFO    | phase1 | Raw data directory: /workspaces/Solar-Forecast-Model/data/raw
+2026-08-21 08:00:31,060 | INFO    | phase1 | Loading WMS data (3 parts)...
+2026-08-21 08:00:31,060 | INFO    | data_pipeline.load_wms | Reading WMS file: Combined_Data_Part_1.xlsx
+2026-08-21 08:01:15,677 | WARNING | data_pipeline.load_wms | Combined_Data_Part_1.xlsx: column 'Ambient Temperature' not found; using known alias 'Ambiant Temperature' instead.
+2026-08-21 08:01:16,054 | INFO    | data_pipeline.load_wms | Reading WMS file: Combined_Data_Part_2.xlsx
+2026-08-21 08:01:57,732 | WARNING | data_pipeline.load_wms | Combined_Data_Part_2.xlsx: column 'Ambient Temperature' not found; using known alias 'Ambiant Temperature' instead.
+2026-08-21 08:01:57,920 | INFO    | data_pipeline.load_wms | Reading WMS file: Combined_Data_Part_3.xlsx
+2026-08-21 08:02:40,712 | WARNING | data_pipeline.load_wms | Combined_Data_Part_3.xlsx: column 'Ambient Temperature' not found; using known alias 'Ambiant Temperature' instead.
+2026-08-21 08:02:40,980 | INFO    | data_pipeline.load_wms | Concatenated 1574382 WMS rows from 3 files
+2026-08-21 08:02:41,776 | WARNING | data_pipeline.load_wms | 97582 non-numeric WMS 'ghi' values coerced to NaN while finalizing the clean WMS frame.
+2026-08-21 08:02:42,183 | WARNING | data_pipeline.load_wms | 37701 non-numeric WMS 'poa' values coerced to NaN while finalizing the clean WMS frame.
+2026-08-21 08:02:42,665 | WARNING | data_pipeline.load_wms | 210681 non-numeric WMS 'diffuse_radiation' values coerced to NaN while finalizing the clean WMS frame.
+2026-08-21 08:02:42,861 | WARNING | data_pipeline.load_wms | 2 non-numeric WMS 'ambient_temp_c' values coerced to NaN while finalizing the clean WMS frame.
+2026-08-21 08:02:43,181 | WARNING | data_pipeline.load_wms | 2 non-numeric WMS 'humidity_pct' values coerced to NaN while finalizing the clean WMS frame.
+2026-08-21 08:02:43,372 | WARNING | data_pipeline.load_wms | 2 non-numeric WMS 'wind_speed_ms' values coerced to NaN while finalizing the clean WMS frame.
+2026-08-21 08:02:43,670 | INFO    | phase1 | Loading Actual Power data...
+2026-08-21 08:02:43,673 | INFO    | data_pipeline.load_power | Reading Actual Power file: Actual Power.xlsx
+2026-08-21 08:02:49,928 | INFO    | data_pipeline.load_power | Sample raw date_raw/time_slot_raw dtypes: datetime64[us] / object. First 5 raw values:
+    date_raw        time_slot_raw
+0 2022-08-01  1900-01-29 00:00:00
+1 2022-08-01  1900-01-29 00:15:00
+2 2022-08-01  1900-01-29 00:30:00
+3 2022-08-01  1900-01-29 00:45:00
+4 2022-08-01  1900-01-29 01:00:00
+2026-08-21 08:02:50,480 | INFO    | phase1 | Checking for out-of-bounds Active Power values to correct...

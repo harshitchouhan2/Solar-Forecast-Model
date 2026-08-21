@@ -1,0 +1,57 @@
+{
+  "dataset": "Actual Power",
+  "n_rows_total": 140256,
+  "n_unparsed_timestamps": 0,
+  "time_range": {
+    "start": "2022-08-01 00:00:00",
+    "end": "2026-07-31 23:45:00"
+  },
+  "missing_timestamps": {
+    "expected_timeline_points": 140256,
+    "actual_unique_timestamps": 140256,
+    "n_missing_timestamps": 0,
+    "pct_missing": 0.0,
+    "n_gap_blocks": 0,
+    "largest_gaps": []
+  },
+  "missing_values": {
+    "active_power_mw": {
+      "n_missing": 579,
+      "pct_missing": 0.4128
+    }
+  },
+  "invalid_values": {
+    "active_power_mw": {
+      "n_below_min": 0,
+      "n_above_max": 1,
+      "n_invalid_total": 1,
+      "pct_invalid": 0.0007,
+      "n_non_numeric_values": 7,
+      "bounds_used": [
+        -0.5,
+        85.0
+      ],
+      "actual_min": -0.17,
+      "actual_max": 296.9
+    }
+  },
+  "sampling_frequency": {
+    "expected_freq_minutes": 15,
+    "modal_observed_freq_minutes": 15.0,
+    "pct_matching_expected_freq": 100.0,
+    "top_observed_intervals_minutes": {
+      "15.0": 140255
+    },
+    "n_intervals_checked": 140255
+  },
+  "duplicate_timestamps": {
+    "n_duplicate_timestamp_rows": 0,
+    "n_unique_duplicated_timestamps": 0
+  },
+  "time_block_consistency": {
+    "n_checked": 140256,
+    "n_mismatches": 0,
+    "pct_mismatch": 0.0,
+    "note": "Mismatches suggest either a non-standard block numbering convention or a timestamp construction issue \u2014 inspect sample mismatched rows before proceeding to alignment."
+  }
+}
